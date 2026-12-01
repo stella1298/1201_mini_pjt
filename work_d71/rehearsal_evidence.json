@@ -1,0 +1,70 @@
+{
+  "1_첫_출시_pass": {
+    "release_id": "rehearsal-70fdb900ace2-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v1",
+    "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.0552526
+  },
+  "2_교체_next_pass": {
+    "release_id": "rehearsal-856d7617cdf7-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v2",
+    "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.284215
+  },
+  "2_보관된_previous": {
+    "release_id": "rehearsal-70fdb900ace2-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v1",
+    "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.0552526
+  },
+  "3_실패_시도_결과": {
+    "ok": false,
+    "reasons": [
+      "맞음→틀림 ['Q1'] > 허용 0개"
+    ]
+  },
+  "3_실패_전_current": {
+    "release_id": "rehearsal-856d7617cdf7-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v2",
+    "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.284215
+  },
+  "3_실패_후_current": {
+    "release_id": "rehearsal-856d7617cdf7-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v2",
+    "candidate_sha256": "856d7617cdf7a977baada7584b9359504a85f5e58502051e43a6ae9e122e0713",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.284215
+  },
+  "3_실패_전후_같음": true,
+  "4_복구_후_current": {
+    "release_id": "rehearsal-70fdb900ace2-185ffd90",
+    "purpose": "rehearsal",
+    "candidate_model": "classroom-candidate-v1",
+    "candidate_sha256": "70fdb900ace24c2087e5cce292812f919ec419fddacb22aab5f807f4693e626a",
+    "baseline_sha256": "f2d99d7faeebb20da9ee074ee226de4a0cc2ed0f15c50e8be4a3973d197c677e",
+    "rules_sha256": "185ffd90ec02e1d34532e688f7b4cfb75eb4f67a2cf9cf063591fb6e9944e1c8",
+    "source_mode": "classroom-fixture",
+    "created_at": 1796107142.0552526
+  },
+  "4_복구가_첫_출시와_같음": true
+}

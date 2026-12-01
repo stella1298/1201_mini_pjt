@@ -1,0 +1,12 @@
+# 접속 토큰
+local_d71/.env
+# 풀이 · 붙여넣기 자료 (개인용)
+_붙여넣기/
+# 캐시
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+# 리허설 임시 상태
+work_d71/rehearsal-*/
+work_d71/classroom_state/
+

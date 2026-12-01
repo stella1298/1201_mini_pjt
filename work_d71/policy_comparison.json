@@ -1,0 +1,12 @@
+{
+  "original": {
+    "ok": false,
+    "reasons": [
+      "맞음→틀림 ['Q1'] > 허용 0개"
+    ]
+  },
+  "alternate": {
+    "ok": true,
+    "reasons": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "image": "미확인: 기존 검증 이미지의 태그와 다이제스트를 사내 레지스트리에서 확인 후 고정. latest 태그는 쓰지 않음",
+  "model_mount": "후보 모델 디렉터리를 컨테이너에 읽기 전용(:ro)으로 마운트. 실제 경로는 미확인(운영 서버 모델 저장소에서 확인). current.json의 candidate_sha256과 대조",
+  "network": "사내 게이트웨이(규정 도우미 API)만 모델 서버 포트를 호출. 외부 인터넷 송신은 차단 여부를 보안 담당과 확인(미확인)",
+  "secrets": "API 키는 이미지 · 저장소에 넣지 않고 실행 시 환경 변수 또는 사내 시크릿 저장소에서 주입. 실제 키는 여기 적지 않음",
+  "readiness": "1) /health 응답(프로세스 생존) 2) 모델 로드 완료 확인 3) 알려진 질문 1건에 기대 답 · 200 확인. 셋 다 통과 전에는 트래픽을 넘기지 않음",
+  "rollback": "rollback() 후 current.json의 모델로 서버를 다시 띄우고, readiness 3단계와 회귀 질문(Q1 등)을 다시 확인. 파일 복구만으로 서비스 복구를 완료로 보지 않음",
+  "ci_evidence": "work_d71/test_status.json, ci_test.log, ci_rehearsal.json, rehearsal_evidence.json, observations.json",
+  "actual_deployment": "미수행: 이 과제는 로컬 파일 기반 출시 리허설입니다."
+}

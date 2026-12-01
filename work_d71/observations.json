@@ -1,0 +1,86 @@
+[
+  {
+    "case": "pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": true,
+      "reasons": []
+    }
+  },
+  {
+    "case": "same_total_flip",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [
+      "Q1"
+    ],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "맞음→틀림 ['Q1'] > 허용 0개"
+      ]
+    }
+  },
+  {
+    "case": "missing_weight",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "가중치 크기 누락 또는 잘못된 값: 원본 10.0, 후보 None"
+      ]
+    }
+  },
+  {
+    "case": "different_questions",
+    "comparable": false,
+    "reasons": [
+      "조건 불일치: question_hash ('synthetic-eight-v1' vs 'different-input')"
+    ],
+    "base_correct": null,
+    "candidate_correct": null,
+    "flips": null,
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "조건 불일치: question_hash ('synthetic-eight-v1' vs 'different-input')"
+      ]
+    }
+  },
+  {
+    "case": "slow",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": false,
+      "reasons": [
+        "응답 시간 기준(실패 0, ttft_p99 ≤ 2.0, chunk_gap_p99 ≤ 0.1)을 만족하는 운용점 없음"
+      ]
+    }
+  },
+  {
+    "case": "next_pass",
+    "comparable": true,
+    "reasons": [],
+    "base_correct": 6,
+    "candidate_correct": 6,
+    "flips": [],
+    "gate": {
+      "ok": true,
+      "reasons": []
+    }
+  }
+]
